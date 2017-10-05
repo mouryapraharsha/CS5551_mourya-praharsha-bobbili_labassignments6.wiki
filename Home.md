@@ -22,6 +22,8 @@ The test cases are given for the respective ionic application.
 
 
 ![](https://github.com/mouryapraharsha/CS5551_mourya-praharsha-bobbili_labassignments6/blob/master/Screenshot%20(3).png)
+
 ![](https://github.com/mouryapraharsha/CS5551_mourya-praharsha-bobbili_labassignments6/blob/master/login%20page.PNG)
+
 ![](https://github.com/mouryapraharsha/CS5551_mourya-praharsha-bobbili_labassignments6/blob/master/registration%20page.PNG)
 
