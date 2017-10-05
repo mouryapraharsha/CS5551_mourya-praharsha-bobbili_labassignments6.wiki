@@ -26,6 +26,7 @@ wireframes are created for login page and registration page.
 
 
 
+
 ![](https://github.com/mouryapraharsha/CS5551_mourya-praharsha-bobbili_labassignments6/blob/master/Screenshot%20(3).png)
 
 ![](https://github.com/mouryapraharsha/CS5551_mourya-praharsha-bobbili_labassignments6/blob/master/login%20page.PNG)
@@ -39,6 +40,12 @@ wireframes are created for login page and registration page.
 
 ![](https://github.com/mouryapraharsha/CS5551_mourya-praharsha-bobbili_labassignments6/blob/master/documentation/Screenshot%20(6).png
 
+
+![](https://github.com/mouryapraharsha/CS5551_mourya-praharsha-bobbili_labassignments6/blob/master/documentation/Screenshot%20(9).png)
+
+![](https://github.com/mouryapraharsha/CS5551_mourya-praharsha-bobbili_labassignments6/blob/master/documentation/Screenshot%20(8).png)
+
+![](https://github.com/mouryapraharsha/CS5551_mourya-praharsha-bobbili_labassignments6/blob/master/documentation/Screenshot%20(10).png)
 
 
 
