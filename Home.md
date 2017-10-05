@@ -45,6 +45,12 @@ wireframes are created for login page and registration page.
 
 ![](https://github.com/mouryapraharsha/CS5551_mourya-praharsha-bobbili_labassignments6/blob/master/documentation/Screenshot%20(8).png)
 
+
+
+for the test case number 2 - registration details, here is the scenario of it
+
+
+
 ![](https://github.com/mouryapraharsha/CS5551_mourya-praharsha-bobbili_labassignments6/blob/master/documentation/Screenshot%20(10).png)
 
 
