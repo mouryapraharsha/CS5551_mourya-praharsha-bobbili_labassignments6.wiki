@@ -22,6 +22,8 @@ result - pass.
   
 result - fail.
 
+wireframes are created for login page and registration page.
+
 
 
 ![](https://github.com/mouryapraharsha/CS5551_mourya-praharsha-bobbili_labassignments6/blob/master/Screenshot%20(3).png)
